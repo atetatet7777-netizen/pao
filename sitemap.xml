@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://paodavovo.example/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/pt/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/recepty/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/recepty/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/receitas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/recepty/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/pt/receitas/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/recepty/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/receitas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/recepty/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/shkola-pekarya/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/shkola-pekarya/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/escola-do-padeiro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/shkola-pekarya/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/pt/escola-do-padeiro/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/shkola-pekarya/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/escola-do-padeiro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/shkola-pekarya/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/obo-mne/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/obo-mne/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/sobre-mim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/obo-mne/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/pt/sobre-mim/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/obo-mne/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/sobre-mim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/obo-mne/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/recepty/pao-de-queijo/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/recepty/pao-de-queijo/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/receitas/pao-de-queijo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/recepty/pao-de-queijo/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/pt/receitas/pao-de-queijo/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/recepty/pao-de-queijo/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/receitas/pao-de-queijo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/recepty/pao-de-queijo/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/recepty/pao-caseiro/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/recepty/pao-caseiro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/receitas/pao-caseiro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/recepty/pao-caseiro/"/>
+  </url>
+  <url>
+    <loc>https://paodavovo.example/pt/receitas/pao-caseiro/</loc>
+    <lastmod>2026-07-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://paodavovo.example/recepty/pao-caseiro/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://paodavovo.example/pt/receitas/pao-caseiro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paodavovo.example/recepty/pao-caseiro/"/>
+  </url>
+</urlset>

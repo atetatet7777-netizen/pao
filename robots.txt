@@ -1,0 +1,21 @@
+# robots.txt — Pão da Vovó
+# Разрешаем весь контент. Закрываем только служебные параметры,
+# чтобы не плодить дубли (сортировки, метки, реферальные ссылки).
+
+User-agent: *
+Allow: /
+
+Disallow: /*?*utm_
+Disallow: /*?*ref=
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+
+# ВАЖНО: ресурсы для рендеринга должны быть открыты (иначе позиции падают)
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.svg$
+Allow: /*.webp$
+Allow: /*.jpg$
+Allow: /*.png$
+
+Sitemap: https://paodavovo.example/sitemap.xml
